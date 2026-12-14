@@ -21,3 +21,56 @@ a:hover{color:#8CFF00}
 .faq summary:hover .fq{color:#8CFF00}
 .faq summary:focus-visible{outline:2px solid #8CFF00;outline-offset:4px}
 button{font:inherit}
+@media (max-width:640px){
+.hd{display:grid!important;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"logo icons" "nav nav";padding:8px 16px 0!important;min-height:0!important;row-gap:6px!important;column-gap:8px!important}
+.hd-logo{grid-area:logo;flex:none!important;gap:8px!important;min-width:0}
+.hd-logoimg{width:36px!important;height:34px!important}
+.hd-title{font-size:20px!important}
+.hd-sub{font-size:10px!important;letter-spacing:.1em!important}
+.hd-icons{grid-area:icons;flex:none!important;gap:0!important}
+.hd-icons>button{width:40px!important;height:40px!important}
+.hd-play{display:none!important}
+.hd-nav{grid-area:nav;flex-wrap:nowrap!important;justify-content:space-between;font-size:15px!important;column-gap:12px!important;overflow-x:auto;border-top:1px solid #2E2D34;padding:10px 2px!important;margin:0 -2px}
+.hd-nav a{white-space:nowrap}
+.bn{margin-bottom:12px!important}
+.bn-sound{height:34px!important;padding:0 10px!important;font-size:12px!important;bottom:22px!important}
+.hero-sec{padding:20px 16px 36px!important}
+.hero-slogan{font-size:24px!important;text-wrap:balance;word-break:keep-all}
+.hero-desc{font-size:14px!important;word-break:keep-all}
+.ft-d,.dr-head p,.ex-gt{word-break:keep-all}
+.ex-shelf{scrollbar-width:none}
+.ex-shelf::-webkit-scrollbar{display:none}
+.ft{padding:0 16px!important}
+.ft-ul{grid-template-columns:1fr 1fr!important;gap:10px!important}
+.ft-li{flex-direction:column;gap:8px!important;padding:16px 8px!important;border:1px solid #2A2830!important;border-radius:12px;background:#100D16;text-align:center;justify-content:flex-start!important}
+.ft-ico{width:36px!important;height:36px!important}
+.ft-ico svg{width:32px;height:32px}
+.ft-t{font-size:15px!important}
+.ft-d{font-size:12px!important;line-height:1.45}
+.dr{padding:56px 16px 8px!important}
+.dr-head{margin-bottom:20px!important}
+.dr-head h2{font-size:22px!important}
+.dr-head p{font-size:14px!important}
+.dr img{border-radius:10px!important}
+.pr{padding:44px 16px 64px!important}
+.pr-head{margin-bottom:18px!important;gap:12px!important}
+.pr-head h2{font-size:24px!important}
+.pr-head span{margin-top:10px!important}
+.pr-ul{grid-template-columns:1fr 1fr!important;gap:12px!important}
+.pr-li{border-radius:12px!important}
+.pr-info{padding:12px 12px 14px!important;gap:4px!important;flex:1}
+.pr-name{font-size:14px!important;line-height:1.35}
+.pr-price{font-size:15px!important;margin:0 0 10px!important;gap:6px!important}
+.pr-btns{grid-template-columns:1fr!important;gap:6px!important;margin-top:auto}
+.pr-btns button{height:38px!important;font-size:13px!important}
+.ex{padding:52px 0 72px!important}
+.ex-in{padding:0 16px!important;gap:36px!important}
+.ex-shelf{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;margin:0 -16px!important;padding:0 16px 6px!important}
+.ex-card{flex:0 0 64%;scroll-snap-align:start}
+.ex-sh{min-height:0!important;gap:4px!important}
+.ex-st{font-size:16px!important}
+.ex-sd{font-size:13px!important}
+.ex-guide{grid-template-columns:1fr 1fr!important;gap:14px!important}
+.ex-gt{font-size:13px!important;padding:0!important;line-height:1.4}
+.pd-tab{font-size:12.5px!important;height:48px!important;padding:0 2px}
+}
